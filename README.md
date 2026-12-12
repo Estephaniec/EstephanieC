@@ -8,9 +8,7 @@ Soy una desarrolladora a la que le gusta crear interfaces intuitivas y escalable
 
 ## ♡ Sobre mí
 
-Estudié en un colegio técnico y, entre todas las especialidades, la que más me llamó fue desarrollo de software. Ahora estudio Informática Empresarial en la Universidad de Costa Rica y estoy haciendo mi práctica empresarial.
-
-Sí a un chocolate, caliente o frío ☕︎
+Estudié en un colegio técnico y, entre todas las especialidades, la que más me llamó fue desarrollo de software. Ahora estudio Informática Empresarial en la Universidad de Costa Rica y estoy tramitando mi título.
 
 ---
 
@@ -177,7 +175,7 @@ Investigación sobre Angular, con un proyecto que consume una API y tiene prueba
 
 ## ✧ Actualmente ⋆.˚
 
-- ♡ Terminando mi práctica empresarial con el módulo de reportes
+- ♡ En busca de empleo (Presencial: Cartago, San José, CR o Remoto en cualquier lugar)
 - ♡ Profundizando en arquitectura de software y patrones de diseño
 - ♡ Mejorando en rendimiento y en experiencia de usuario
 - ♡ Abierta a conversar sobre proyectos y oportunidades como full stack
