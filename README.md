@@ -127,6 +127,24 @@ Solución sobre AdventureWorks: un ETL que carga las ventas por internet a un da
 ### Investigación sobre Angular
 Investigación sobre Angular, con un proyecto que consume una API y tiene pruebas unitarias, de integración y E2E. [Ver repositorio](https://github.com/Estephaniec/Investigacion_EstephanieCerdasMolina)
 
+### PROINSA (sitio web corporativo)
+
+Proyecto de desarrollo web con ASP.NET Web Forms, C#, .NET Framework 4.8 y JavaScript
+
+Sitio web corporativo para PROINSA (Proyectos Inteligentes), enfocado en presentar la empresa, su catálogo de productos RFID y sus soluciones tecnológicas. El sitio permite conocer los servicios y productos de la empresa, con contenido en español e inglés y una interfaz adaptable a distintos dispositivos.
+
+<details> <summary>Lo que hice</summary>
+
+↳ El desarrollo de las páginas corporativas: Inicio, Nosotros, Productos, Soluciones y Contacto  
+↳ La presentación y organización del catálogo de productos RFID, incluyendo lectores, antenas, impresoras y dispositivos handheld  
+↳ La sección de soluciones tecnológicas, incluyendo AMS Mobile y AMS Control Panel  
+↳ La implementación de contenido bilingüe (español e inglés)  
+↳ La construcción de interfaces utilizando ASP.NET Web Forms, HTML y CSS  
+↳ La implementación de funcionalidades e interactividad con JavaScript y jQuery  
+↳ La adaptación del diseño para distintos tamaños de pantalla mediante Bootstrap  
+
+</details>
+
 ---
 
 ## ✦ Stack tecnológico ⋆.˚
